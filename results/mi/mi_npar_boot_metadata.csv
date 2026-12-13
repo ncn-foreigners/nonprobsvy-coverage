@@ -1,2 +1,2 @@
 script,estimator,dgp,n_cells,total_runtime_sec,workers,nonprobsvy_version,r_version,platform,commit_sha,run_date
-mi_npar_boot,mi,default,1,195.934377670288,2,0.3.0,4.6.2,x86_64-pc-linux-gnu,3029f69,2026-12-06T14:38:59Z
+mi_npar_boot,mi,default,1,128.179980754852,2,0.3.0,4.6.2,x86_64-pc-linux-gnu,185b4c6,2026-12-13T20:11:50Z
