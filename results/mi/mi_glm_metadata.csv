@@ -1,2 +1,2 @@
 script,estimator,dgp,n_cells,total_runtime_sec,workers,nonprobsvy_version,r_version,platform,commit_sha,run_date
-mi_glm,mi,default,4,550.899648427963,2,0.3.0,4.6.2,x86_64-pc-linux-gnu,185b4c6,2026-12-13T20:18:38Z
+mi_glm,mi,default,4,670.728786468506,2,0.3.0,4.6.2,x86_64-pc-linux-gnu,5efbdc1,2026-12-20T11:11:13Z

@@ -1,2 +1,2 @@
 script,estimator,dgp,n_cells,total_runtime_sec,workers,nonprobsvy_version,r_version,platform,commit_sha,run_date
-mi_pmm_boot,mi,default,2,1150.22224903107,2,0.3.0,4.6.1,x86_64-pc-linux-gnu,030f07d,2026-09-27T10:59:01Z
+mi_pmm_boot,mi,default,2,903.750509500504,2,0.3.0,4.6.2,x86_64-pc-linux-gnu,5efbdc1,2026-12-20T11:14:55Z
